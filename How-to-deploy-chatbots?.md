@@ -91,6 +91,11 @@ Copy the .env file with keys
 scp -i ~/nesta_keys/your-key.pem .env ubuntu@your-ec2-instance-ip-address:dsp_nesta_brain/.env
 ```
 
+If your streamlit app has a password (recommended!) then copy the streamit secrets as well
+```
+scp -i ~/nesta_keys/your-key.pem -r .streamlit ubuntu@your-ec2-instance-ip-address:dsp_nesta_brain/.streamlit
+```
+
 And you should be all set to run the Streamlit app (use nohup to run it in the background)
 ```
 nohup streamit run app.py &
