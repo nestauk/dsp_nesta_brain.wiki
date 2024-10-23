@@ -98,7 +98,7 @@ scp -i ~/nesta_keys/your-key.pem -r .streamlit ubuntu@your-ec2-instance-ip-addre
 
 And you should be all set to run the Streamlit app (use nohup to run it in the background)
 ```
-nohup streamit run app.py &
+nohup streamlit run app.py &
 ```
 
 ### Updating
