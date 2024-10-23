@@ -121,6 +121,10 @@ kill streamit-process-id
 
 And restart the app
 ```
+poetry shell
+```
+
+```
 nohup streamit run app.py &
 ```
 
