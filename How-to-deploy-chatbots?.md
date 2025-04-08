@@ -96,6 +96,9 @@ If your streamlit app has a password (recommended!) then copy the streamit secre
 scp -i ~/nesta_keys/your-key.pem -r .streamlit ubuntu@your-ec2-instance-ip-address:dsp_nesta_brain/.streamlit
 ```
 
+Note: If you're deploying the app using caddy and a domain name, then you will need to change the DEPLOY_MODE in the config.py file to True, so that it redirects to the correct address after authentication.
+
+
 And you should be all set to run the Streamlit app (use nohup to run it in the background)
 ```
 nohup streamlit run app.py &
